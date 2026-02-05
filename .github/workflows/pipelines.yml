@@ -23,7 +23,7 @@ jobs:
       uses: aws-actions/amazon-ecr-login@v2
     - name: Build Docker image
       run: |
-        docker build -t vue-practice-activity-app:latest .
+        docker build -t coursera/practice-activity-app:latest .
 
     - name: Push Docker image to Amazon ECR
       run: |
